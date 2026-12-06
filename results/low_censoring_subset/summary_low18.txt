@@ -1,0 +1,7 @@
+residual censoring: 0.068% of cells
+mean RMSE (log10): random_k3 0.1163, environmental_k3 0.1232, spatial_k3 0.1326, loso 0.2145
+LOSO / random ratio: 1.844
+LOSO minus random: +0.0982
+elements worse under LOSO: 18 of 18
+share of LOSO gap, environmental_k3: 0.070
+share of LOSO gap, spatial_k3: 0.166
